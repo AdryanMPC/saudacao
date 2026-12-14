@@ -1,0 +1,365 @@
+====================================================
+GUIA RÁPIDO GIT + GITHUB
+====================================================
+
+----------------------------------------------------
+0. VERIFICAR CONFIGURAÇÃO
+----------------------------------------------------
+
+Ver nome configurado:
+
+git config --global user.name
+
+Ver email configurado:
+
+git config --global user.email
+
+Ver todas as configurações:
+
+git config --global --list
+
+
+----------------------------------------------------
+1. CRIAR UM REPOSITÓRIO NOVO
+----------------------------------------------------
+
+Entrar na pasta:
+
+cd caminho_da_pasta
+
+Inicializar Git:
+
+git init
+
+
+----------------------------------------------------
+2. ENVIAR UM ARQUIVO NOVO
+----------------------------------------------------
+
+Adicionar arquivo:
+
+git add nome_do_arquivo
+
+Criar commit:
+
+git commit -m "Adicionado arquivo"
+
+Enviar para GitHub:
+
+git push
+
+
+----------------------------------------------------
+3. ENVIAR TODOS OS ARQUIVOS ALTERADOS
+----------------------------------------------------
+
+Adicionar tudo:
+
+git add .
+
+Criar commit:
+
+git commit -m "Atualização"
+
+Enviar:
+
+git push
+
+
+----------------------------------------------------
+4. CRIAR UMA PASTA E ENVIAR
+----------------------------------------------------
+
+Criar pasta:
+
+mkdir pasta
+
+OBS:
+Git não salva pastas vazias.
+
+Crie um arquivo dentro:
+
+echo teste > pasta/arquivo.txt
+
+Depois:
+
+git add .
+git commit -m "Nova pasta"
+git push
+
+
+----------------------------------------------------
+5. ATUALIZAR UM PROJETO
+----------------------------------------------------
+
+Após modificar arquivos:
+
+git add .
+
+git commit -m "Descrição da alteração"
+
+git push
+
+
+----------------------------------------------------
+6. VER O STATUS DO PROJETO
+----------------------------------------------------
+
+git status
+
+Mostra:
+
+- Arquivos modificados
+- Arquivos novos
+- Arquivos prontos para commit
+
+
+----------------------------------------------------
+7. VER HISTÓRICO DE COMMITS
+----------------------------------------------------
+
+git log
+
+Versão resumida:
+
+git log --oneline
+
+
+----------------------------------------------------
+8. BAIXAR UM REPOSITÓRIO DO GITHUB
+----------------------------------------------------
+
+git clone URL_DO_REPOSITORIO
+
+Exemplo:
+
+git clone https://github.com/usuario/projeto.git
+
+Entrar na pasta:
+
+cd projeto
+
+
+----------------------------------------------------
+9. BAIXAR ALTERAÇÕES DO GITHUB
+----------------------------------------------------
+
+git pull
+
+Baixa e atualiza o projeto local.
+
+
+----------------------------------------------------
+10. CONECTAR PROJETO LOCAL AO GITHUB
+----------------------------------------------------
+
+Adicionar repositório remoto:
+
+git remote add origin URL
+
+Exemplo:
+
+git remote add origin https://github.com/usuario/projeto.git
+
+Definir branch principal:
+
+git branch -M main
+
+Primeiro envio:
+
+git push -u origin main
+
+
+----------------------------------------------------
+11. VER REPOSITÓRIOS REMOTOS
+----------------------------------------------------
+
+git remote -v
+
+
+----------------------------------------------------
+12. REMOVER REPOSITÓRIO REMOTO
+----------------------------------------------------
+
+git remote remove origin
+
+
+----------------------------------------------------
+13. ALTERAR REPOSITÓRIO REMOTO
+----------------------------------------------------
+
+git remote set-url origin NOVA_URL
+
+
+----------------------------------------------------
+14. CRIAR UMA NOVA BRANCH
+----------------------------------------------------
+
+git branch nome_branch
+
+Entrar na branch:
+
+git checkout nome_branch
+
+Criar e entrar:
+
+git checkout -b nome_branch
+
+
+----------------------------------------------------
+15. VOLTAR PARA MAIN
+----------------------------------------------------
+
+git checkout main
+
+
+----------------------------------------------------
+16. ENVIAR UMA BRANCH
+----------------------------------------------------
+
+git push -u origin nome_branch
+
+
+----------------------------------------------------
+17. VER BRANCHES
+----------------------------------------------------
+
+git branch
+
+Ver branch remotas:
+
+git branch -a
+
+
+----------------------------------------------------
+18. DESCARTAR ALTERAÇÕES NÃO SALVAS
+----------------------------------------------------
+
+ATENÇÃO:
+Apaga alterações locais.
+
+git restore nome_arquivo
+
+
+----------------------------------------------------
+19. APAGAR TODOS OS ARQUIVOS NÃO RASTREADOS
+----------------------------------------------------
+
+ATENÇÃO:
+AÇÃO IRREVERSÍVEL
+
+git clean -fd
+
+
+----------------------------------------------------
+20. BAIXAR SEM ALTERAR NADA
+----------------------------------------------------
+
+git fetch
+
+
+----------------------------------------------------
+21. IGNORAR ARQUIVOS
+----------------------------------------------------
+
+Criar arquivo:
+
+.gitignore
+
+Exemplo:
+
+node_modules/
+*.log
+.vscode/
+
+
+----------------------------------------------------
+22. FLUXO MAIS USADO NO DIA A DIA
+----------------------------------------------------
+
+git status
+
+git add .
+
+git commit -m "Descrição"
+
+git push
+
+
+----------------------------------------------------
+23. FLUXO PARA PEGAR ATUALIZAÇÕES
+----------------------------------------------------
+
+git pull
+
+git status
+
+
+----------------------------------------------------
+24. COMANDOS QUE VOCÊ MAIS VAI USAR
+----------------------------------------------------
+
+git status
+
+git add .
+
+git commit -m "mensagem"
+
+git push
+
+git pull
+
+git log --oneline
+
+git clone URL
+
+
+----------------------------------------------------
+25. SIGNIFICADO DOS TERMOS
+----------------------------------------------------
+
+Repository (Repositório)
+Projeto armazenado no Git.
+
+Commit
+Foto do estado atual do projeto.
+
+Push
+Enviar alterações para o GitHub.
+
+Pull
+Baixar alterações do GitHub.
+
+Clone
+Copiar um repositório do GitHub.
+
+Branch
+Linha paralela de desenvolvimento.
+
+Main
+Branch principal.
+
+Origin
+Nome padrão do repositório remoto.
+
+----------------------------------------------------
+EXEMPLO COMPLETO
+----------------------------------------------------
+
+mkdir saudacao
+
+cd saudacao
+
+git init
+
+echo oi > saudacao.txt
+
+git add .
+
+git commit -m "Primeiro commit"
+
+git remote add origin https://github.com/usuario/saudacao.git
+
+git branch -M main
+
+git push -u origin main
